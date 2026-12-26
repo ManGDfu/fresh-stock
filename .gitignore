@@ -1,0 +1,17 @@
+/target/
+/tomcat/
+.vscode/
+.idea/
+*.class
+*.war
+*.log
+*.bak
+*.mdf
+*.ldf
+*.zip
+.env*
+*.local.*
+database.properties
+.DS_Store
+Thumbs.db
+node_modules/

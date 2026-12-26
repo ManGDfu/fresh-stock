@@ -1,0 +1,8 @@
+.account strong{font-size:12px;background:#e7f6f1;color:#087564;padding:5px 10px;border-radius:18px}
+#preview-sheet{width:min(950px,94vw);max-height:82vh}
+#preview-sheet h1{margin:0 auto 0 0;font-size:21px}
+#preview-sheet .linebar{position:sticky;top:-24px;padding:12px 0;background:white}
+#preview-sheet button{cursor:pointer}
+#preview-sheet .scroll{max-height:60vh}
+#preview-sheet th{position:sticky;top:0;background:#edf6f4}
+#preview-sheet p{max-width:52em;line-height:2}

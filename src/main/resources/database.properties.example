@@ -1,0 +1,4 @@
+# 配置示例。运行时读取环境变量，无需复制为 properties 文件。
+STOCK_DB_URL=jdbc:sqlserver://127.0.0.1:1433;databaseName=预制菜库存管理系统;encrypt=true;trustServerCertificate=true;loginTimeout=5;
+STOCK_DB_USER=stock_app
+# STOCK_DB_PASSWORD 由启动脚本交互读取

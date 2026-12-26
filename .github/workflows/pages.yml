@@ -1,0 +1,32 @@
+name: Publish read-only preview
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Stage public assets only
+        run: |
+          assets=src/main/webapp/assets
+          mkdir -p "_site/$assets"
+          cp index.html _site/
+          cp -R preview _site/
+          cp "$assets"/{app.js,board.js,echarts.min.js,echarts.LICENSE.txt,style.css,tokens.css,functional.css,ops.css,suite.css} "_site/$assets/"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4

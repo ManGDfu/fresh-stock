@@ -1,0 +1,81 @@
+/* 鲜序 · 业务页面 */
+body.dashboard-page{--paper:#f4f7f8;--primary:#007e69}
+.workspace .dashboard-main{display:grid;gap:18px;max-width:1700px}
+.dashboard-page .panel{min-width:0;padding:clamp(16px,2vw,32px)}
+.panel :is(h1,h2){margin:0 0 16px}
+.panel h1{font-size:23px}.panel h2{font-size:18px}
+.linebar,.items-heading{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:0 0 18px}
+.linebar h1,.items-heading h1{margin:0 auto 0 0}
+.panel .linebar label,.signin label{display:grid;gap:6px;font-weight:500}
+.dashboard-page :is(.linebar,.signin,.doc-line,dialog,#count-grid) :is(input:not([type=checkbox]),select,textarea){width:auto;max-width:100%;min-width:0;height:40px;border:1px solid #d1dfde;border-radius:9px;background:white;color:#1b3438;padding:0 11px;font:14px "Microsoft YaHei"}
+.dashboard-page :is(.panel,.signin,dialog,.items-heading) button:not(.text-button):not(.primary):not(.solid):not(th button):not(.item-form button){background:#f0f6f5;color:#086654;border:1px solid #dfeae7;border-radius:8px;padding:8px 14px}
+.dashboard-page :is(button.solid,a.solid){display:inline-flex;justify-content:center;align-items:center;border:0;border-radius:9px;background:#007e69;color:white;min-height:40px;padding:8px 17px;font-weight:600;cursor:pointer}
+.panel a:not(.solid,.chosen,.primary){color:#007460}.panel a:hover{text-decoration:underline}
+.dashboard-page button.solid:hover,.dashboard-page a.solid:hover{background:#075c4e}
+.scroll{overflow:auto;max-width:100%;margin:15px 0 22px}
+.scroll table{width:100%;border-collapse:collapse;text-align:left;font-size:14px}
+.scroll :is(td,th){padding:15px 12px;white-space:nowrap;border-bottom:1px solid #e5eeec;text-align:left}
+.scroll th{font-weight:600;color:#536c70}.scroll details p{max-width:480px;overflow-wrap:anywhere;white-space:normal}
+.scroll th button{font:inherit;color:inherit;border:none;background:none;padding:0}
+.panel .tabs2{gap:4px;border-bottom:1px solid #e4ecea}
+.panel .tabs2 a{padding:10px 16px;color:#56716c;font-weight:500}
+.tabs2 .chosen{border-bottom:3px solid #028974;background:#eef9f6;color:#006756;border-radius:7px 7px 0 0}
+.tag,.type{display:inline-block;font-weight:600;padding:4px 10px;border-radius:7px;font-size:13px;background:#eef2f3;color:#526267}
+.POSTED,.IN,.RETURN{background:#e3f7ee;color:#087456}.REJECTED,.REVERSAL,.LOSS,.warn{background:#ffecee;color:#ad3444}.PENDING,.COUNT{background:#fff3dc;color:#965216}.OUT,.MOVE{background:#eaf1ff;color:#365ab3}
+.flash,.warn,#fefo{padding:14px;border-radius:10px}
+.flash,#fefo{background:#e3f6ee;color:#086a55}
+.numbers{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:14px;margin:16px 0 22px}
+.numbers div{padding:16px;color:#54716f;background:linear-gradient(135deg,#eff9f5,#f5f8fd);border-radius:13px}
+.numbers b{display:block;font-size:22px;color:#143b38}
+.timeline{border-left:2px solid #c7e4dc;padding-left:20px;margin-left:10px}
+.timeline article{position:relative;padding:10px 0 18px;line-height:2}
+.timeline article:before{content:"";position:absolute;width:12px;height:12px;background:#09876f;border:4px solid #ecf9f4;border-radius:50%;left:-31px;top:15px}
+.panel a.detail{display:block;border-bottom:1px solid #e6eded;padding:14px 0}
+.dashboard-page .doc-line{display:grid;grid-template-columns:repeat(auto-fit,minmax(164px,1fr));gap:12px;padding:18px;background:#f5f9f8;border-radius:14px;margin:16px 0;align-items:end}
+.dashboard-page .doc-line label{min-width:0;display:grid;gap:6px}
+.doc-line small{color:#087461;font-size:13px}
+#count-grid input{max-width:135px}
+#tasks button{min-height:43px;padding:6px 0}
+#tasks svg{padding:6px}
+#tasks span{white-space:normal}
+#records select{max-width:245px}
+.dashboard-page dialog{border:none;border-radius:16px;padding:24px;max-width:95vw;max-height:94dvh;color:var(--ink)}
+.dashboard-page dialog::backdrop{background:#102e3670;backdrop-filter:blur(3px)}
+#handling form{display:grid;gap:14px}
+.dashboard-page dialog.drawer{margin:0 0 0 auto;width:min(540px,97vw);height:100dvh;max-height:100dvh;border-radius:20px 0 0 20px;padding:0}
+.drawer .items-form-panel{border:0;box-shadow:none}
+.drawer form.item-form{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+.drawer .item-form>*{grid-column:1!important}
+.exit-drawer{float:right}
+.welcome{min-height:100dvh;display:grid;grid-template-columns:1.16fr 1fr;background:white;align-items:center}
+.identity{background:radial-gradient(ellipse at 15% 80%,#176256,transparent 65%),#0d3235;color:white;height:100%;display:flex;flex-direction:column;justify-content:center;padding:12%;position:relative;overflow:hidden}
+.identity b{font-size:26px;letter-spacing:5px;color:#93f1ce}
+.identity h1{color:white;font-size:clamp(24px,3vw,50px);margin:24px 0 0}
+.identity p{color:#bce3d7;letter-spacing:2px}
+.identity svg.building{position:static;width:100%;z-index:0;margin-top:30px}
+.signin{display:grid;gap:21px;width:min(365px,90%);margin:auto}
+.signin h1{font-size:30px;margin:0}
+.signin label.see{display:flex;align-items:center}
+.signin .see input{width:16px;height:16px}
+.signin button.solid{height:48px}
+.problem{grid-column:1/-1;max-width:600px;margin:auto}
+@media(max-width:800px){.welcome{display:flex;flex-direction:column;justify-content:start}.identity{width:100%;height:auto;padding:32px}.identity svg.building{display:none}.signin{padding:26px 0}.linebar>*{max-width:100%}.linebar input{min-width:0}.linebar h1{width:100%}.dashboard-page .sidebar{overscroll-behavior:contain}}
+@media print{.sidebar,.workspace-header,.grid-tools,button,.actions,.flash,.linebar input,.linebar select,.tabs2{display:none!important}.dashboard-page .workspace{margin:0!important}.dashboard-page .panel,.workspace main{padding:0;border:0;box-shadow:none}.scroll{overflow:visible}.scroll :is(td,th){font-size:10px;padding:5px;white-space:normal;overflow-wrap:anywhere}.scroll tr[hidden]:not([data-filtered]){display:table-row!important}tr{break-inside:avoid}.panel a{color:black!important}body.dashboard-page{background:white}table{table-layout:fixed;min-width:0!important}}
+
+.identity svg.building{height:clamp(168px,28vh,295px);flex:none}
+.distribution{padding:12px 16px;background:#f2f8f8;border-radius:10px;font-size:13px;color:#33575a}
+.workspace .dashboard-main .items-form-panel{min-width:0}
+@media(max-width:600px){.numbers{grid-template-columns:repeat(2,minmax(0,1fr))}.numbers b{font-size:16px}.linebar label{width:100%}.linebar input:not([type=hidden]){width:100%}}
+
+/* Storage status overrides shared dialog button styles. */
+#board dialog .cells button[data-loc]{
+ background:color-mix(in srgb,var(--tone) 15%,white);
+ border:1px solid var(--tone);border-top:5px solid var(--tone);
+ color:#183434;min-width:83px;text-align:center;padding:7px 10px
+}
+#board dialog .cells button[data-grade="-1"]{background:#f6f8fa;border-color:#dae4e3}
+#board dialog .cells button[data-loc] small{display:block;color:#3c5558;font-size:11px}
+#board dialog .cells button[data-loc]:focus{outline-offset:2px}
+#board .loss-info{margin-top:10px}
+body[data-page="users"] .panel form.linebar{align-items:flex-end}
+body[data-page="users"] .linebar button.solid{height:40px;padding-block:0;margin:0}

@@ -1,0 +1,1 @@
+<%@page contentType="text/html;charset=UTF-8" %><%request.setAttribute("screen","error");request.setAttribute("title","访问提示");%><jsp:include page="layout.jsp"/>

@@ -1,0 +1,6 @@
+<%@ page contentType="text/html;charset=UTF-8" import="cn.edu.stock.util.Auth,java.util.List,cn.edu.stock.dao.Sql.Row" %>
+<section class="panel" id="records" data-section="alerts">正在加载…</section>
+<script defer src="assets/records.js?v=41"></script>
+<template id="cases"><%for(Row a:(List<Row>)request.getAttribute("cases")){%>
+<i data-id="<%=a.id("case_id")%>" data-kind="<%=a.h("risk")%>" data-ref="<%=a.id("ref_id")%>" data-name="<%=a.h("description")%>" data-handler="<%=a.h("real_name")%>" data-start="<%=a.h("started_at")%>" data-open="<%=a.h("opened_at")%>" data-closed="<%=a.h("closed_at")%>" data-note="<%=a.h("note")%>" data-doc="<%=a.id("document_id")%>" data-code="<%=a.h("document_no")%>"></i><%}%></template>
+<dialog id="handling"><h2>登记处理</h2><form method="post" action="alerts"><input type="hidden" name="csrf" value="<%=Auth.csrf(request)%>"><input type="hidden" name="id"><input name="note" maxlength="200" placeholder="处理说明" required><input name="code" placeholder="关联单号（可选）"><button class="solid">保存</button><button type="button" onclick="this.closest('dialog').close()">取消</button></form></dialog>

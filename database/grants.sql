@@ -1,0 +1,16 @@
+﻿IF USER_ID('stock_app') IS NULL CREATE USER stock_app FOR LOGIN stock_app;
+GRANT SELECT, INSERT, UPDATE, DELETE ON dbo.item TO stock_app;
+GRANT SELECT, INSERT, UPDATE, DELETE ON dbo.warehouse TO stock_app;
+GRANT SELECT, INSERT, UPDATE, DELETE ON dbo.warehouse_zone TO stock_app;
+GRANT SELECT, INSERT, UPDATE, DELETE ON dbo.location TO stock_app;
+GRANT SELECT, INSERT, UPDATE, DELETE ON dbo.item_batch TO stock_app;
+GRANT SELECT, INSERT, UPDATE, DELETE ON dbo.sys_user TO stock_app;
+GRANT SELECT, INSERT, UPDATE, DELETE ON dbo.inventory TO stock_app;
+GRANT SELECT, INSERT, UPDATE, DELETE ON dbo.stock_document TO stock_app;
+GRANT SELECT, INSERT, UPDATE, DELETE ON dbo.stock_document_line TO stock_app;
+GRANT SELECT ON dbo.operation_log TO stock_app;
+GRANT SELECT ON dbo.stock_flow TO stock_app;
+GRANT SELECT,INSERT,UPDATE ON dbo.count_task TO stock_app;
+GRANT SELECT,INSERT,UPDATE ON dbo.count_line TO stock_app;
+GRANT SELECT,INSERT,UPDATE ON dbo.alert_case TO stock_app;
+GRANT EXECUTE ON dbo.sync_risks TO stock_app;

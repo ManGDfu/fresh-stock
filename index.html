@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>鲜序 · 库存工作台</title>
+<link rel="stylesheet" href="./src/main/webapp/assets/style.css">
+<link rel="stylesheet" href="./src/main/webapp/assets/functional.css">
+<link rel="stylesheet" href="./src/main/webapp/assets/ops.css">
+<link rel="stylesheet" href="./src/main/webapp/assets/suite.css">
+<link rel="stylesheet" href="./preview/site.css">
+</head>
+<body class="dashboard-page">
+<aside class="sidebar" data-admin="true"><a class="brand" href="./"><span class="brand-mark"><i></i><i></i><i></i></span><span class="brand-name">鲜序<small>预制菜库存管理系统</small></span></a><nav aria-label="主导航"></nav></aside>
+<div class="workspace"><header class="workspace-header"><div class="breadcrumb">工作台</div><div class="account"><span>访客</span><strong>只读展示</strong></div></header>
+<main class="dashboard-main functional-main"><div id="board" class="master-dashboard">正在加载工作台…</div><noscript>请启用 JavaScript 查看图表。</noscript></main></div>
+<dialog id="preview-sheet"><div class="linebar"><h1></h1><button onclick="this.closest('dialog').close()">关闭</button></div><div id="preview-content"></div></dialog>
+<script src="./preview/site.js"></script>
+<script src="./src/main/webapp/assets/app.js"></script>
+<script src="./src/main/webapp/assets/echarts.min.js"></script>
+<script src="./src/main/webapp/assets/board.js"></script>
+</body></html>

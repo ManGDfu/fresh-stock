@@ -1,0 +1,1 @@
+<%@ page contentType="text/html;charset=UTF-8" %><div id="board" class="master-dashboard">正在读取库存…</div><script defer src="assets/echarts.min.js"></script><script defer src="assets/board.js?v=41"></script>

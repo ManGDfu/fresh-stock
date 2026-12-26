@@ -1,0 +1,22 @@
+:root{
+ --font-body:"Microsoft YaHei","PingFang SC",Arial,sans-serif;
+ --paper:#f4f7f6;
+ --surface:#ffffff;
+ --canvas:#f4f6f8;
+ --well:#f1f6f4;
+ --ink:#20332f;
+ --secondary:#5a7069;
+ --primary:#00866a;
+ --primary-strong:#00644f;
+ --primary-light:#47a98f;
+ --on-primary:#ffffff;
+ --line:#dce6e1;
+ --selected:#e5f2ec;
+ --field-border:#7c9289;
+ --focus:#00644f;
+ --error:#b43c35;
+ --notice:#233c33;
+ --selection:#c3e7d8;
+ --transparent:transparent;
+ --shadow:0 12px 48px #18382e0d;
+}

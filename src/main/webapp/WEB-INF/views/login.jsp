@@ -1,0 +1,8 @@
+<%@page contentType="text/html;charset=UTF-8" import="cn.edu.stock.util.Auth,java.util.List,cn.edu.stock.dao.Sql.Row" %>
+<%String csrf="<input type='hidden' name='csrf' value='"+Auth.csrf(request)+"'>";%><%boolean setup=request.getServletPath().equals("/setup")||"创建首位管理员".equals(request.getAttribute("title"));%>
+<section class="identity"><b>鲜序</b><h1>预制菜库存管理系统</h1><p>批次追溯　　仓储作业　　库存预警</p>
+<svg class="building" viewBox="0 0 520 255" aria-hidden="true"><defs><g id="box"><path fill="#45b397" d="M0 27L60 0L120 27V94L60 121L0 94Z"/><path fill="#b0f0d5" d="M0 27L60 0L120 27L60 54Z"/><path fill="#238b7c" d="M60 54L120 27V94L60 121Z"/><path fill="#fff9d2" d="M22 17L32 12L92 39V62L82 67V44Z"/><path fill="#defced" d="M10 64L42 78V94L10 80Z"/></g></defs><path fill="#174e4a" d="M6 170L233 74L515 165L280 255Z"/><use href="#box" x="65" y="90"/><use href="#box" x="188" y="107"/><use href="#box" x="188" y="39"/><use href="#box" x="313" y="85"/></svg></section>
+<form class="signin" method="post" action="<%=setup?"setup":"login"%>"><h1><%=setup?"创建首位管理员":"欢迎回来"%></h1><%if(request.getAttribute("error")!=null){%><p class="warn" role="alert"><%=Auth.h(request.getAttribute("error"))%></p><%}%><%=csrf%><label>用户名<input name="username" maxlength="40" autocomplete="username" required></label><%if(setup){%><label>姓名<input name="realName" maxlength="40" required></label><%}%>
+<label>密码<input type="password" name="password" autocomplete="<%=setup?"new-password":"current-password"%>" required></label>
+<label class="see"><input type="checkbox" onchange="this.form.elements.password.type=this.checked?'text':'password'"> 显示密码</label>
+<button class="solid"><%=setup?"创建并登录":"登录系统"%></button></form>
